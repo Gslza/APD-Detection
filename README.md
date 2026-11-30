@@ -1,4 +1,4 @@
-# Deteksi Objek: Kelapa, Mangga, Tomat
+# Deteksi Objek: Helm, Boot, Vest
 
 Aplikasi inference Streamlit untuk membandingkan dua model:
 - **Model A**: YOLO (Ultralytics)
@@ -24,7 +24,7 @@ streamlit run app.py
 ```
 
 ## Catatan
-- Letakkan bobot terbaik di folder `weights/`.
+- Letakkan bobot terbaik di folder `model/`.
 - Urutan `CLASS_NAMES` di `app.py` harus sama dengan urutan class saat training Faster R-CNN.
 - Webcam real-time memakai `streamlit-webrtc` (opsional).
 
