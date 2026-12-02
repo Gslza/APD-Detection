@@ -1,0 +1,5 @@
+*.pt filter=lfs diff=lfs merge=lfs -text
+*.pth filter=lfs diff=lfs merge=lfs -text
+Model/Frcnn/best.pt filter=lfs diff=lfs merge=lfs -text
+Model/Fcnn/best.pt filter=lfs diff=lfs merge=lfs -text
+Model/Yolo/best.pt filter=lfs diff=lfs merge=lfs -text
